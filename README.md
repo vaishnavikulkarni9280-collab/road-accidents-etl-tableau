@@ -27,3 +27,6 @@ Python, pandas, SQLAlchemy, PostgreSQL, SQL, Tableau Public
 - `accidents.csv`: original data
 - `accidents_clean.csv`: cleaned data
 - `accidents_road.csv`: road accidents only, 2023 removed (used in Tableau)
+- ## SQL analysis
+
+The queries behind the analysis are in `analysis_queries.sql`: a row-count check after loading, road deaths by year, and severity by state (deaths per 100 recorded accidents, excluding 2023 and states with fewer than 10,000 recorded accidents).
